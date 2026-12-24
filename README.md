@@ -1,4 +1,4 @@
-# SnakeOnWatch
+# WatchSnake
 
 A classic Snake game for the Samsung Galaxy Watch Ultra, built for a round screen. Swipe to steer, eat apples, and stay away from the wall and your own tail.
 
@@ -46,7 +46,7 @@ Swiping down from the top middle of the screen opens the watch's quick panel. Ap
 
 You need a round watch with Wear OS 5 or newer, and [`adb`](https://developer.android.com/tools/adb) on a computer on the same Wi-Fi. Tested on a Galaxy Watch Ultra with Wear OS 6.
 
-1. Download `SnakeOnWatch.apk` from the [Releases page](https://github.com/LowCaffeine/SnakeOnWatch/releases).
+1. Download `SnakeOnWatch.apk` from the [Releases page](https://github.com/LowCaffeine/WatchSnake/releases).
 2. On the watch, open **Settings > About watch > Software information** and tap **Software version** repeatedly to turn on Developer options.
 3. In **Settings > Developer options**, turn on **ADB debugging** and **Wireless debugging**.
 4. Tap **Pair new device**, then pair using the address and code it shows:
@@ -71,7 +71,7 @@ Open the project in Android Studio, or run this with JDK 17 or newer and the And
 
 The APK is written to `app/build/outputs/apk/release/`. It is signed with your computer's debug key, so uninstall the released version before installing your own build.
 
-Built with Kotlin and Jetpack Compose for Wear OS. The game rules live in [`SnakeGame.kt`](app/src/main/java/com/khl/snakeonwatch/SnakeGame.kt), a plain Kotlin class with [unit tests](app/src/test/java/com/khl/snakeonwatch/SnakeGameTest.kt).
+Built with Kotlin and Jetpack Compose for Wear OS. The game rules live in [`SnakeGame.kt`](app/src/main/java/com/khl/watchsnake/SnakeGame.kt), a plain Kotlin class with [unit tests](app/src/test/java/com/khl/watchsnake/SnakeGameTest.kt).
 
 ## License
 

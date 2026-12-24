@@ -1,4 +1,4 @@
-package com.khl.snakeonwatch
+package com.khl.watchsnake
 
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size

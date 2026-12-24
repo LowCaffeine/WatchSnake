@@ -1,4 +1,4 @@
-package com.khl.snakeonwatch
+package com.khl.watchsnake
 
 import android.hardware.display.DisplayManager
 import android.os.Bundle

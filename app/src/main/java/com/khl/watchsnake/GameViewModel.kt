@@ -1,4 +1,4 @@
-package com.khl.snakeonwatch
+package com.khl.watchsnake
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel

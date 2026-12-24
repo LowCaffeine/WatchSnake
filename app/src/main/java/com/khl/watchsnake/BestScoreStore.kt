@@ -1,4 +1,4 @@
-package com.khl.snakeonwatch
+package com.khl.watchsnake
 
 import android.content.Context
 import androidx.datastore.preferences.core.edit

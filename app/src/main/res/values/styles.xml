@@ -1,7 +1,7 @@
 <resources>
     <!-- Swipe-to-dismiss is off so that a right swipe steers the snake.
          The app handles the "leave" swipe itself on the menu screens. -->
-    <style name="Theme.SnakeOnWatch" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+    <style name="Theme.WatchSnake" parent="@android:style/Theme.DeviceDefault.NoActionBar">
         <item name="android:windowSwipeToDismiss">false</item>
         <item name="android:windowBackground">@android:color/black</item>
     </style>
