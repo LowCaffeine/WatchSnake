@@ -1,10 +1,10 @@
-package com.khl.watchsnake
+package com.khl.snakeonwatch
 
-import com.khl.watchsnake.Direction.DOWN
-import com.khl.watchsnake.Direction.LEFT
-import com.khl.watchsnake.Direction.RIGHT
-import com.khl.watchsnake.Direction.UP
-import com.khl.watchsnake.World.cell
+import com.khl.snakeonwatch.Direction.DOWN
+import com.khl.snakeonwatch.Direction.LEFT
+import com.khl.snakeonwatch.Direction.RIGHT
+import com.khl.snakeonwatch.Direction.UP
+import com.khl.snakeonwatch.World.cell
 import kotlin.random.Random
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

@@ -1,4 +1,4 @@
-package com.khl.watchsnake
+package com.khl.snakeonwatch
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background

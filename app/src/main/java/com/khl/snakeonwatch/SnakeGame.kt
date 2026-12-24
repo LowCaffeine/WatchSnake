@@ -1,4 +1,4 @@
-package com.khl.watchsnake
+package com.khl.snakeonwatch
 
 import kotlin.math.hypot
 import kotlin.random.Random

@@ -9,10 +9,11 @@ require(snakeTheme in setOf("CLASSIC", "NEON", "RETRO")) {
 }
 
 android {
-    namespace = "com.khl.watchsnake"
+    namespace = "com.khl.snakeonwatch"
     compileSdk = 37
 
     defaultConfig {
+        // Keeps the original ID: changing it would install a second app and lose the saved best score.
         applicationId = "com.khl.watchsnake"
         minSdk = 34
         targetSdk = 36

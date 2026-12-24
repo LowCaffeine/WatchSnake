@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "WatchSnake"
+rootProject.name = "SnakeOnWatch"
 include(":app")
