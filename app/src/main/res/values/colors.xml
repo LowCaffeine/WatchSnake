@@ -1,0 +1,5 @@
+<resources>
+    <color name="icon_bg_classic">#AAD751</color>
+    <color name="icon_bg_neon">#06130C</color>
+    <color name="icon_bg_retro">#9BBC0F</color>
+</resources>
